@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: retail-postgres
+    environment:
+      POSTGRES_USER: retail
+      POSTGRES_PASSWORD: retail
+      POSTGRES_DB: retail
+    ports:
+      - "5432:5432"
+    volumes:
+      - retail-pgdata:/var/lib/postgresql/data
+
+volumes:
+  retail-pgdata:

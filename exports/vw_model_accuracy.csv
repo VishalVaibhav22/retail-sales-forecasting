@@ -1,0 +1,5 @@
+model_name,model_type,months_tested,mape_pct,rmse
+"SARIMA(1,1,1)(0,1,1,12)",advanced,36,1.30,6944
+Gradient Boosting (YoY Growth),advanced,36,1.44,7575
+Seasonal Naive,baseline,36,3.23,15522
+Naive,baseline,36,6.70,41451
